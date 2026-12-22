@@ -1,0 +1,15 @@
+.gradle/
+build/
+local/properties
+.idea/
+.kotlin/
+gradle.properties
+
+local.properties
+
+gradle.properties
+local.properties
+.gradle/
+build/
+.idea/
+.kotlin/\
